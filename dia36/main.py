@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 from app.dataset import POINTS, VALUES
 
-TOPOLOGY = [2, 8, 16, 1]
+TOPOLOGY = [2, 16, 32, 1]
 LR, N_TRAIN, RES, EVERY = 0.1, 2500, 50, 25
 
 
